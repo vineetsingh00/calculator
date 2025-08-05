@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculator</title>
+  <link rel="stylesheet" href="calculator.css" />
+</head>
+<body>
+  <div id="big-container">
+  <div id="calculator" class="dark-mode">
+     <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+      <h3 style="color: white; margin: 0;">Calculator</h3>
+      <button id="toggle-theme" title="Toggle Light/Dark Mode">🌞</button>
+    </div>
+    <input type="text" id="display" readonly />
+    <div class="button-container">
+        <button class="button" data-value="clearAll">C</button>
+        <button class="button" data-value="clearOne">←</button>
+        <button class="button" data-value="1">1</button>
+        <button class="button" data-value="2">2</button>
+        <button class="button" data-value="+">+</button>
+        <button class="button" data-value="3">3</button>
+        <button class="button" data-value="4">4</button>
+        <button class="button" data-value="-">-</button>
+        <button class="button" data-value="5">5</button>
+        <button class="button" data-value="6">6</button>
+        <button class="button" data-value="*">*</button>
+        <button class="button" data-value="7">7</button>
+        <button class="button" data-value="8">8</button>
+        <button class="button" data-value="/">/</button>
+        <button class="button" data-value="=">=</button>
+        <button class="button" data-value="9">9</button>
+        <button class="button" data-value="0">0</button>
+        <button class="button" data-value=".">.</button>
+      </div>
+    </div>
+  </div>
+  <script src="calculator.js"></script>
+</body>
+</html>
